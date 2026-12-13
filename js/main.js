@@ -54,9 +54,7 @@
   function drawStrands() {
     const box = $("[data-strands]"), w = strandWidths[size], h = box.clientHeight;
     const n = Math.max(2, Math.floor((box.clientWidth - 24) / (w + 24)));
-    box.innerHTML = Array.from({ length: n }, (_, i) =>
-      `<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}"><g transform="translate(0 ${-(i % 2) * w * .46})">${window.plait(w, h, tones)}</g></svg>`
-    ).join("");
+    box.innerHTML = Array.from({ length: n }, (_, i) => window.hangingBraid(w, h - 14 - (i % 2) * 22, tones)).join("");
   }
 
   function setSize(next) {
@@ -80,6 +78,15 @@
   $("[data-flat]").replaceChildren(...flat.map(f => el("li", {}, row("div", f.name, f.price))));
   setSize(size);
 
+  // Braids framing the portrait
+  function drawFrame() {
+    const w = innerWidth <= 800 ? 24 : 40;
+    $$("[data-hang]").forEach((box, i) => {
+      box.innerHTML = window.hangingBraid(w, box.clientHeight - i * w, ["#d95d7e", "#9c1f47", "#f3cfc4"]);
+    });
+  }
+  drawFrame();
+
   // Braided band under the hero, drawn downward then turned on its side
   function drawBand() {
     const box = $("[data-plait='across']"), len = box.clientWidth, w = 38;
@@ -94,7 +101,7 @@
     if (innerWidth === lastWidth) return;
     lastWidth = innerWidth;
     clearTimeout(timer);
-    timer = setTimeout(() => { drawBand(); drawStrands(); }, 150);
+    timer = setTimeout(() => { drawBand(); drawStrands(); drawFrame(); }, 150);
   });
 
   // Gallery

@@ -29,8 +29,7 @@ window.SITE = {
   // Add your own client photos here: drop the file in assets/img and add a line.
   gallery: [
     { src: "assets/img/crowns.webp",   w: 710, h: 592, alt: "Two women wearing full, rounded natural hair", caption: "Natural crowns" },
-    { src: "assets/img/bantu.webp",    w: 245, h: 266, alt: "Two women with Bantu knots and cornrows, embracing", caption: "Bantu knots and cornrows" },
-    { src: "assets/img/heritage.webp", w: 238, h: 413, alt: "Archival photo of women braiding one another’s hair", caption: "Braiding, hand to hand" }
+    { src: "assets/img/bantu.webp",    w: 245, h: 266, alt: "Two women with Bantu knots and cornrows, embracing", caption: "Bantu knots and cornrows" }
   ],
 
   products: [
