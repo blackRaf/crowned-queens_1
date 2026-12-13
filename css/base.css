@@ -1,0 +1,47 @@
+@font-face { font-family: "Shoulders"; src: url("../assets/fonts/big-shoulders-display-latin-800-normal.woff2") format("woff2"); font-weight: 800; font-display: swap; }
+@font-face { font-family: "Shoulders"; src: url("../assets/fonts/big-shoulders-display-latin-900-normal.woff2") format("woff2"); font-weight: 900; font-display: swap; }
+@font-face { font-family: "Figtree"; src: url("../assets/fonts/figtree-latin-wght-normal.woff2") format("woff2"); font-weight: 300 900; font-display: swap; }
+
+/* One hue, five depths. Marigold is the only guest. */
+:root {
+  --wine: #3d0a1f;
+  --berry: #9c1f47;
+  --rose: #d95d7e;
+  --blush: #f3cfc4;
+  --petal: #fcecea;
+  --marigold: #f6a64b;
+  --display: "Shoulders", Impact, "Arial Narrow", sans-serif;
+  --body: "Figtree", system-ui, sans-serif;
+  --gutter: clamp(1.25rem, 6vw, 6rem);
+  --space: clamp(4rem, 10vw, 8rem);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 4.5rem; }
+body { font: 400 1.0625rem/1.6 var(--body); color: var(--wine); background: var(--petal); overflow-x: hidden; }
+img { display: block; max-width: 100%; height: auto; }
+ul { list-style: none; }
+a { color: inherit; text-underline-offset: .2em; }
+h1, h2 { font-family: var(--display); font-weight: 900; line-height: .9; text-wrap: balance; }
+h2 { font-size: clamp(2.75rem, 7vw, 5.5rem); }
+h3 { font: 800 1.75rem/1.1 var(--display); margin: 3rem 0 .5rem; }
+p { max-width: 60ch; }
+:focus-visible { outline: 3px solid var(--marigold); outline-offset: 3px; }
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 1rem; top: 1rem; z-index: 20; background: var(--petal); color: var(--wine); padding: .5rem 1rem; }
+
+.btn {
+  display: inline-block; font: 700 1rem var(--body); cursor: pointer; text-decoration: none;
+  padding: .9rem 1.6rem; border-radius: 99px; border: 2px solid var(--marigold);
+  background: var(--marigold); color: var(--wine); transition: transform .15s, background-color .2s;
+}
+.btn:hover { background: var(--blush); border-color: var(--blush); }
+.btn:active { transform: scale(.97); }
+.btn-line { background: transparent; border-color: currentColor; color: inherit; }
+.btn-line:hover { color: var(--wine); }
+.btn-small { padding: .4rem 1.1rem; font-size: .95rem; }
+.actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; animation: none !important; }
+}

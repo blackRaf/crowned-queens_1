@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Crowned Queens Braiding | Ottawa, Winnipeg and Brandon</title>
+  <meta name="description" content="Knotless, box, Fulani and goddess braids, twists and cornrows in Ottawa, Winnipeg and Brandon. See prices and book.">
+  <link rel="icon" href="assets/img/logo.webp">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/sections.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top">
+    <a class="wordmark" href="#main">Crowned Queens</a>
+    <nav aria-label="Main">
+      <a href="#styles">Prices</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#care">Hair care</a>
+      <a class="btn btn-small" href="#book">Book</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="hero-copy">
+        <h1>Wear your crown</h1>
+        <p>Braids and twists by Tito, for adults and kids, in Ottawa, Winnipeg and Brandon.</p>
+        <div class="actions">
+          <a class="btn" href="#book">Book an appointment</a>
+          <a class="btn btn-line" href="#styles">See prices</a>
+        </div>
+      </div>
+      <div class="portrait">
+        <img src="assets/img/logo.webp" width="772" height="772" alt="Crowned Queens logo: a smiling girl with braided buns and pink bows">
+      </div>
+    </section>
+
+    <div class="plait plait-band" data-plait="across" aria-hidden="true"></div>
+
+    <section class="styles" id="styles">
+      <div class="section-head">
+        <h2>Pick your size</h2>
+        <p>Choose how fine you want your braids or twists and the prices follow.</p>
+      </div>
+      <div class="sizer">
+        <div class="sizer-pick">
+          <div class="segmented" role="group" aria-label="Braid size">
+            <button type="button" data-size="small" aria-pressed="false">Small</button>
+            <button type="button" data-size="medium" aria-pressed="true">Medium</button>
+            <button type="button" data-size="large" aria-pressed="false">Large</button>
+          </div>
+          <div class="strands" data-strands aria-hidden="true"></div>
+        </div>
+        <div>
+          <ul class="prices" data-sized aria-live="polite"></ul>
+          <h3>Cornrows, crochet and kids</h3>
+          <ul class="prices" data-flat></ul>
+          <p class="fine">Large box braids include jumbo. Tap any sized style to start a booking.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery" id="gallery">
+      <div class="section-head">
+        <h2>Crowns of every kind</h2>
+        <p>See the latest work on <a data-instagram>Instagram</a>.</p>
+      </div>
+      <div class="shots" data-gallery></div>
+    </section>
+
+    <section class="roots">
+      <h2>More than a hairstyle</h2>
+      <div>
+        <p>Braiding has been part of African life for thousands of years. A style could speak of family, age or marital status before its wearer said a word.</p>
+        <p>Those patterns travelled across oceans and generations. Crowned Queens is here to promote Black hair and culture, one head at a time.</p>
+      </div>
+    </section>
+
+    <section class="care" id="care">
+      <div class="section-head">
+        <h2>Care between visits</h2>
+        <p>Order by direct message. Available on campus.</p>
+      </div>
+      <div class="products" data-products></div>
+    </section>
+
+    <section class="book" id="book">
+      <div class="section-head">
+        <h2>Book your chair</h2>
+        <p>Fill this in, then send it by text or email. Your appointment is set once Tito replies.</p>
+        <ul class="contacts">
+          <li><a data-phone></a></li>
+          <li><a data-email></a></li>
+          <li><a data-instagram></a></li>
+        </ul>
+      </div>
+      <form data-booking>
+        <label>Your name <input name="name" autocomplete="name" required></label>
+        <label>Style <select name="style" required></select></label>
+        <label>Size
+          <select name="size">
+            <option>Small</option><option selected>Medium</option><option>Large</option><option>Not sized</option>
+          </select>
+        </label>
+        <label>City <select name="city" required></select></label>
+        <label>Preferred date <input type="date" name="date" required></label>
+        <label class="wide">Anything else? <textarea name="notes" rows="3" placeholder="Length, colour, a child’s age"></textarea></label>
+        <div class="actions wide">
+          <button class="btn" type="submit" value="sms">Send by text</button>
+          <button class="btn btn-line" type="submit" value="email">Send by email</button>
+        </div>
+        <p class="status wide" role="status" data-status></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <img src="assets/img/logo.webp" width="64" height="64" alt="">
+    <p>Crowned Queens Braiding Salon<br><span data-cities></span></p>
+  </footer>
+
+  <dialog class="viewer" data-viewer>
+    <form method="dialog"><button class="btn btn-small">Close</button></form>
+    <img alt=""><p></p>
+  </dialog>
+
+  <script src="js/data.js"></script>
+  <script src="js/plait.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
